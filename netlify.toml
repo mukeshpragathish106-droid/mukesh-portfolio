@@ -1,0 +1,7 @@
+# Static site: no framework, no dependencies, and no build step.
+# The site files (index.html, hero-video.mp4) live in the "mukesh porfolio" folder
+# and are published as-is. server.js in that folder is only a local preview server
+# and is not used on Netlify.
+[build]
+  publish = "mukesh porfolio"
+  command = ""
